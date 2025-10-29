@@ -1,0 +1,28 @@
+# ------------------------------
+# Archivos de Python
+# ------------------------------
+__pycache__/           # Cachés compilados por Python
+*.py[cod]              # Archivos .pyc, .pyo, .pyd
+*$py.class             # Archivos temporales creados por Python
+
+# ------------------------------
+# Entorno virtual
+# ------------------------------
+venv/                 
+
+# ------------------------------
+# Archivos de configuración de entorno
+# ------------------------------
+*.env                  
+
+# ------------------------------
+# Archivos de macOS
+# ------------------------------
+.DS_Store              
+.AppleDouble
+.LSOverride
+
+# Carpetas temporales de Spotlight y TimeMachine
+.Spotlight-V100
+.Trashes
+*.swp                  
